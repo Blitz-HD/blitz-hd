@@ -3,7 +3,7 @@
 Welcome to my corner of GitHub!  
 I like coding, design things, test them (so I can see If they break (on purpose) to fix them), and learning along the way and many more.
 
-- 🔭 Currently working on: a Ticket System Bot for Discord  
+- 🔭 Currently working on: Secret
 - 🌱 Learning more about: PHP  
 - 👯 Open to collaborating on: N/A
 - 📫 Reach me at: N/A
